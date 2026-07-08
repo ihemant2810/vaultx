@@ -72,6 +72,13 @@
   .privacy li{padding-left:32px;position:relative;color:var(--muted)}
   .privacy li::before{content:"\2713";position:absolute;left:0;color:var(--ok);font-weight:800}
 
+  /* Screenshots */
+  .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+  .shot{background:var(--bg2);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .shot img{display:block;width:100%;height:auto}
+  .shot .cap{padding:14px 18px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+  .shot .cap b{color:var(--text);font-weight:600}
+
   .final{text-align:center}
   footer{border-top:1px solid var(--line);padding:36px 0;text-align:center;color:var(--muted);font-size:.88rem}
   footer a{color:var(--accent2);text-decoration:none}
@@ -112,6 +119,24 @@
       <div class="feature"><span class="ic">🖼️</span><h3>Private photo viewer</h3><p>Browse hidden photos with thumbnails, a slideshow, and EXIF details.</p></div>
       <div class="feature"><span class="ic">👆</span><h3>Windows Hello</h3><p>Unlock with your fingerprint, face, or device PIN — backed by your PC's secure hardware.</p></div>
       <div class="feature"><span class="ic">🛟</span><h3>Recovery &amp; backups</h3><p>A 12-word recovery phrase plus encrypted <code>.vault</code> backups keep your data safe.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Take a look</p>
+    <h2>Simple, clean, and yours</h2>
+    <p class="lead">A calm, private space for the things that matter — no clutter, no noise.</p>
+    <div class="shots">
+      <div class="shot">
+        <img src="shot-dashboard.png" alt="Vault X dashboard showing secured files, storage, and quick actions" loading="lazy" />
+        <div class="cap"><b>Dashboard</b> — everything at a glance, organized by type.</div>
+      </div>
+      <div class="shot">
+        <img src="shot-settings.png" alt="Vault X settings: Windows Hello, auto-lock, decoy PIN, and stealth mode" loading="lazy" />
+        <div class="cap"><b>Serious controls</b> — Windows Hello, auto-lock, decoy PIN, and stealth mode.</div>
+      </div>
     </div>
   </div>
 </section>
