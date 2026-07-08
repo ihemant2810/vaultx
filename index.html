@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vault X — Encrypt & hide your files, photos, and notes. 100% offline.</title>
+<meta name="description" content="Vault X is a private, offline vault for Windows. Encrypt and hide your sensitive files, photos, and notes behind a PIN or Windows Hello. No accounts, no cloud, no tracking. Free on the Microsoft Store." />
+<meta property="og:title" content="Vault X — private, offline file vault for Windows" />
+<meta property="og:description" content="Encrypt and hide your files, photos, and notes behind a PIN or Windows Hello. 100% offline. Free on the Microsoft Store." />
+<meta property="og:type" content="website" />
+<style>
+  :root{
+    --bg:#0a0a12; --bg2:#0f0f1c; --card:#14142400; --card-bg:#15152a;
+    --text:#ececf5; --muted:#9b9bb5; --line:#26263f;
+    --accent:#7c6bff; --accent2:#5b8dff; --ok:#3ecf8e;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Inter,sans-serif;
+    background:var(--bg); color:var(--text); line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  .btn{
+    display:inline-block;background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#fff;font-weight:600;text-decoration:none;padding:14px 28px;border-radius:12px;
+    font-size:1.05rem;box-shadow:0 8px 30px rgba(124,107,255,.35);transition:transform .15s ease;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn.secondary{background:transparent;border:1px solid var(--line);box-shadow:none;color:var(--muted)}
+
+  /* Hero */
+  header{position:relative;overflow:hidden;padding:96px 0 72px;text-align:center;
+    background:radial-gradient(1200px 500px at 50% -10%,rgba(124,107,255,.18),transparent 60%),var(--bg);}
+  .logo{width:76px;height:76px;border-radius:20px;margin:0 auto 24px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    display:flex;align-items:center;justify-content:center;font-size:38px;
+    box-shadow:0 10px 40px rgba(124,107,255,.45);}
+  h1{font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.1;letter-spacing:-.02em;margin-bottom:18px;font-weight:800}
+  .tagline{font-size:clamp(1.05rem,2.5vw,1.35rem);color:var(--muted);max-width:640px;margin:0 auto 32px}
+  .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:20px}
+  .subcta{font-size:.9rem;color:var(--muted)}
+  .subcta b{color:var(--ok)}
+
+  /* Trust bar */
+  .trust{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:40px}
+  .chip{border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:.82rem;color:var(--muted);background:rgba(255,255,255,.02)}
+
+  section{padding:72px 0}
+  .eyebrow{color:var(--accent);font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;text-align:center;margin-bottom:12px}
+  h2{font-size:clamp(1.6rem,3.5vw,2.2rem);text-align:center;letter-spacing:-.02em;margin-bottom:14px;font-weight:800}
+  .lead{text-align:center;color:var(--muted);max-width:620px;margin:0 auto 48px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+  .feature{background:var(--card-bg);border:1px solid var(--line);border-radius:16px;padding:26px}
+  .feature .ic{font-size:26px;margin-bottom:14px;display:block}
+  .feature h3{font-size:1.1rem;margin-bottom:8px}
+  .feature p{color:var(--muted);font-size:.95rem}
+
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;counter-reset:s}
+  .step{position:relative;padding:26px 22px;border-radius:16px;background:var(--bg2);border:1px solid var(--line)}
+  .step::before{counter-increment:s;content:counter(s);position:absolute;top:-16px;left:22px;
+    width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));
+    display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff}
+  .step h3{margin:8px 0 6px}
+  .step p{color:var(--muted);font-size:.95rem}
+
+  .privacy{background:linear-gradient(180deg,var(--bg2),var(--bg));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .privacy ul{list-style:none;max-width:620px;margin:0 auto;display:grid;gap:12px}
+  .privacy li{padding-left:32px;position:relative;color:var(--muted)}
+  .privacy li::before{content:"\2713";position:absolute;left:0;color:var(--ok);font-weight:800}
+
+  .final{text-align:center}
+  footer{border-top:1px solid var(--line);padding:36px 0;text-align:center;color:var(--muted);font-size:.88rem}
+  footer a{color:var(--accent2);text-decoration:none}
+  footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">🔒</div>
+    <h1>Your private files, locked away.<br>On your PC. Not the cloud.</h1>
+    <p class="tagline">Vault X encrypts and hides your sensitive files, photos, and notes behind a PIN or Windows Hello — completely offline. No accounts. No cloud. No tracking.</p>
+    <div class="cta-row">
+      <a class="btn" href="https://apps.microsoft.com/detail/9PBH9W19KRWF" target="_blank" rel="noopener">Get it free on the Microsoft Store</a>
+    </div>
+    <p class="subcta"><b>Free</b> &middot; Windows 10 &amp; 11 &middot; No account required</p>
+
+    <div class="trust">
+      <span class="chip">AES-256-GCM encryption</span>
+      <span class="chip">Argon2id key protection</span>
+      <span class="chip">Windows Hello</span>
+      <span class="chip">100% offline</span>
+      <span class="chip">No telemetry</span>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">What it does</p>
+    <h2>One place for everything private</h2>
+    <p class="lead">Hide a sensitive document, lock a folder of photos, or keep private notes — all encrypted on your own machine.</p>
+    <div class="grid">
+      <div class="feature"><span class="ic">🗂️</span><h3>Hide files &amp; photos</h3><p>Move anything into the vault. The original is removed from where it used to sit.</p></div>
+      <div class="feature"><span class="ic">🔐</span><h3>Lock in place</h3><p>Encrypt a file right where it lives, without moving it. Unlock it when you need it.</p></div>
+      <div class="feature"><span class="ic">📝</span><h3>Secure notes</h3><p>Keep passwords, codes, and private thoughts in an encrypted notebook.</p></div>
+      <div class="feature"><span class="ic">🖼️</span><h3>Private photo viewer</h3><p>Browse hidden photos with thumbnails, a slideshow, and EXIF details.</p></div>
+      <div class="feature"><span class="ic">👆</span><h3>Windows Hello</h3><p>Unlock with your fingerprint, face, or device PIN — backed by your PC's secure hardware.</p></div>
+      <div class="feature"><span class="ic">🛟</span><h3>Recovery &amp; backups</h3><p>A 12-word recovery phrase plus encrypted <code>.vault</code> backups keep your data safe.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="privacy">
+  <div class="wrap">
+    <p class="eyebrow">Built for privacy</p>
+    <h2>Your files never leave your device</h2>
+    <ul>
+      <li>100% offline — no servers, no accounts, no analytics, no ads.</li>
+      <li>Every file and note is encrypted with authenticated AES-256-GCM.</li>
+      <li>Your PIN is never stored — it only unwraps a random key that protects your data.</li>
+      <li>Optional decoy PIN opens a separate, empty vault under pressure.</li>
+      <li>Auto-lock on inactivity, when Windows locks, or with a quick-hide hotkey.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2>Three steps to private</h2>
+    <p class="lead"></p>
+    <div class="steps">
+      <div class="step"><h3>Set a PIN</h3><p>Create a PIN or use Windows Hello, and save your 12-word recovery phrase.</p></div>
+      <div class="step"><h3>Add your files</h3><p>Drop in documents, photos, or notes — they're encrypted instantly.</p></div>
+      <div class="step"><h3>Lock it up</h3><p>Everything stays hidden and encrypted until you unlock. Restore anytime.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Keep your private things private.</h2>
+    <p class="lead">Free on the Microsoft Store. No sign-up, no catch.</p>
+    <a class="btn" href="https://apps.microsoft.com/detail/9PBH9W19KRWF" target="_blank" rel="noopener">Download Vault X — Free</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Hemant Suthar &middot; <a href="https://ihemant2810.github.io/vaultx-privacy/" target="_blank" rel="noopener">Privacy Policy</a> &middot; <a href="mailto:hemantsuthar2810@gmail.com">Contact</a></p>
+    <p style="margin-top:8px;opacity:.6">Vault X is a local tool that works on files you choose. It collects nothing about you.</p>
+  </div>
+</footer>
+
+</body>
+</html>
